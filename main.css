@@ -196,10 +196,22 @@
       overflow: hidden;
   }
 
+
+
   /* 모달 위에서 스크롤해도 뒤 화면으로 넘어가지 않게 */
   .modal-overlay {
       overscroll-behavior: contain;
   }
+
+  /* 목차 링크 */
+  .list-no a span {
+      color: #222 !important;
+  }
+
+  .list-no a:hover {
+      text-decoration: none !important;
+  }
+
 
 
   /* 공통 */
@@ -616,7 +628,7 @@
       padding: 0 20px;
       width: 320px;
       flex-shrink: 0;
-      
+
   }
 
   .realtime-search {
@@ -755,7 +767,7 @@
   /* open */
   .contents {
       display: block;
-     
+
   }
 
   .contents.close {
@@ -1696,6 +1708,17 @@
   table.wiki-table td.present {
       text-align: left !important;
       font-style: italic;
+  }
+
+  /* 음성 대사 하단 줄 보더 바텀 */
+  table.blue-table .voice-table.sub-table-blue td:nth-child(even) {
+      padding: 0 10px;
+      line-height: 34px;
+      background-image:
+          linear-gradient(to top, var(--nw-bg-alt) 1px, transparent 1px),
+          repeating-linear-gradient(to bottom, transparent 0, transparent 33px, #e2e2e4 33px, #e2e2e4 34px);
+      font-size: 15px;
+      text-align: left !important;
   }
 
   /* 반응형 */
